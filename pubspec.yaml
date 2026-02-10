@@ -1,0 +1,24 @@
+name: app_cultivo
+description: Gestor de plantas
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^20.0.0
+  shared_preferences: ^2.1.1
+  flutter_colorpicker: ^1.1.0
+  http: ^1.1.0
+  intl: ^0.18.1
+ 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+
