@@ -1,4 +1,4 @@
-package com.example.app_cultivo
+package com.app_cultivo
 
 import io.flutter.embedding.android.FlutterActivity
 
